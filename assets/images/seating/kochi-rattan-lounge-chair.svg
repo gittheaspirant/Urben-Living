@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF0E4"/>
+      <stop offset="100%" stop-color="#EAD4BA"/>
+    </linearGradient>
+    <linearGradient id="teak" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9A5622"/>
+      <stop offset="100%" stop-color="#5A2E12"/>
+    </linearGradient>
+    <pattern id="cane" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#E8C794"/>
+      <path d="M0,8 L8,0 L16,8 L8,16 Z" fill="none" stroke="#9C6B30" stroke-width="1.4"/>
+      <circle cx="8" cy="8" r="2.2" fill="#6E441A" opacity="0.45"/>
+    </pattern>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3A1D0B" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#3A1D0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="645" rx="220" ry="26" fill="url(#sh)"/>
+  <!-- Rear legs -->
+  <polygon points="240,460 264,460 250,625 230,625" fill="#4B250E"/>
+  <polygon points="536,460 560,460 570,625 550,625" fill="#4B250E"/>
+  <!-- Cane Backrest Frame -->
+  <rect x="236" y="185" width="328" height="230" rx="28" fill="url(#teak)"/>
+  <rect x="256" y="205" width="288" height="190" rx="20" fill="url(#cane)" stroke="#703E19" stroke-width="3"/>
+  <!-- Cream Linen Back Cushion -->
+  <rect x="275" y="230" width="250" height="175" rx="22" fill="#F8F3EC" stroke="#DDD0C0" stroke-width="2"/>
+  <!-- Seat Frame & Cushion -->
+  <rect x="215" y="428" width="370" height="44" rx="10" fill="url(#teak)"/>
+  <rect x="225" y="392" width="350" height="58" rx="16" fill="#FAF6F0" stroke="#DDD0C0" stroke-width="2"/>
+  <!-- Sculpted Armrests -->
+  <path d="M210,365 Q215,342 248,342 L285,342 L285,365 L235,365 L235,442 L210,442 Z" fill="url(#teak)"/>
+  <path d="M590,365 Q585,342 552,342 L515,342 L515,365 L565,365 L565,442 L590,442 Z" fill="url(#teak)"/>
+  <!-- Front Tapered Legs with Brass Caps -->
+  <polygon points="222,472 250,472 234,642 212,642" fill="url(#teak)"/>
+  <polygon points="550,472 578,472 588,642 566,642" fill="url(#teak)"/>
+  <polygon points="215,612 237,612 234,642 212,642" fill="#C9A24B"/>
+  <polygon points="563,612 585,612 588,642 566,642" fill="#C9A24B"/>
+  <text x="400" y="720" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#5A2E12" letter-spacing="2">KOCHI RATTAN &amp; TEAK LOUNGE CHAIR</text>
+  <text x="400" y="748" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#8C6B53" letter-spacing="3">URBEN LIVING • STUDIO ELEVATION</text>
+</svg>

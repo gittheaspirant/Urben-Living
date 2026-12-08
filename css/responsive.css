@@ -1,0 +1,233 @@
+/* ==========================================================================
+   URBEN LIVING — Responsive Stylesheet
+   Breakpoints: 1440px (desktop), 1024px (tablet landscape),
+                768px (tablet portrait), 360px (mobile-first adjustments)
+   ========================================================================== */
+
+/* Tablet Landscape & Small Desktop (<= 1120px) */
+@media (max-width: 1120px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .products-grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .trust-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .rooms-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+
+  .footer-contact {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Tablet Portrait (<= 960px) */
+@media (max-width: 960px) {
+  .main-nav {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .hero-grid,
+  .split-feature,
+  .product-detail-grid,
+  .newsletter-box {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .hero-floating-card {
+    left: 16px;
+    bottom: 16px;
+  }
+
+  .shop-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .mobile-filter-toggle {
+    display: inline-flex;
+  }
+
+  .filter-sidebar {
+    position: static;
+    display: none;
+  }
+
+  .filter-sidebar.open {
+    display: block;
+    margin-bottom: 20px;
+  }
+
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .order-summary-card {
+    position: static;
+  }
+
+  .features-grid,
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile Large / Phablet (<= 768px) */
+@media (max-width: 768px) {
+  .section {
+    padding: 56px 0;
+  }
+
+  .container {
+    padding: 0 18px;
+  }
+
+  .products-grid,
+  .products-grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .trust-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .features-grid,
+  .testimonials-grid,
+  .form-grid,
+  .craft-pillars {
+    grid-template-columns: 1fr;
+  }
+
+  .newsletter-box {
+    padding: 32px 22px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+
+  .cart-item-card {
+    grid-template-columns: 80px 1fr;
+  }
+
+  .cart-item-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 8px;
+    border-top: 1px solid var(--border-light);
+  }
+}
+
+/* Small Mobile (<= 480px, tested down to 360px) */
+@media (max-width: 480px) {
+  :root {
+    --header-height: 68px;
+  }
+
+  .announcement-bar {
+    font-size: 0.72rem;
+    padding: 7px 10px;
+  }
+
+  .brand-logo img {
+    height: 38px;
+  }
+
+  .header-actions {
+    gap: 6px;
+  }
+
+  .icon-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hero {
+    padding: 28px 0 44px;
+  }
+
+  .hero-stats {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .hero-stat strong {
+    font-size: 1.2rem;
+  }
+
+  .hero-floating-card {
+    display: none;
+  }
+
+  .products-grid,
+  .products-grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .rooms-grid,
+  .trust-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-card-actions {
+    grid-template-columns: 1fr auto;
+  }
+
+  .pdp-actions-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .qty-selector {
+    justify-content: space-between;
+  }
+
+  .prose {
+    padding: 24px 18px;
+  }
+
+  .form-card {
+    padding: 22px 16px;
+  }
+
+  .back-to-top {
+    bottom: 16px;
+    left: 16px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .toast-container {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+  }
+}

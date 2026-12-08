@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop All Furniture | Urben Living</title>
+  <meta name="description" content="Browse Urben Living's full catalog of solid Sheesham beds, walnut dining tables, velvet &amp; rattan seating, marble bistro sets, and bedside storage." />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="announcement-bar">
+    Complimentary White-Glove Delivery &amp; Assembly • Use demo code <strong>URBEN10</strong> in cart for 10% off
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Urben Living Home">
+        <img src="assets/images/brand/urben-living-logo.jpg" alt="Urben Living — Designed to Define Your Space" />
+      </a>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html" class="active">Shop</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="search-toggle-btn" aria-label="Search catalog" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <a href="cart.html#wishlist-anchor" class="icon-btn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="badge-count empty" data-wishlist-badge>0</span>
+        </a>
+        <a href="cart.html" class="icon-btn" aria-label="Shopping Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="badge-count empty" data-cart-badge>0</span>
+        </a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="search-bar-drawer" id="search-bar-drawer">
+      <div class="container">
+        <form class="header-search-form" id="header-search-form" role="search">
+          <input type="search" placeholder="Search beds, rattan bedside tables, velvet armchairs..." aria-label="Search furniture" />
+          <button type="submit" class="btn btn-brass btn-sm">Search</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-hidden="true">
+    <div class="mobile-nav-panel">
+      <div class="mobile-nav-header">
+        <span style="font-family: var(--font-serif); font-size: 1.2rem; color: var(--brass-light);">Urben Living</span>
+        <button type="button" id="mobile-nav-close" aria-label="Close menu" style="font-size: 1.6rem; color: var(--bg-cream);">×</button>
+      </div>
+      <nav class="mobile-nav-links" aria-label="Mobile Navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop All Furniture</a>
+        <a href="collections.html">Collections &amp; Rooms</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact &amp; Showrooms</a>
+        <a href="cart.html">Shopping Cart</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <span>Shop Catalog</span>
+        </nav>
+        <h1>Furniture Catalog</h1>
+        <p>Explore 24 handcrafted pieces across Bedroom, Dining, Living, and Cafe &amp; Hospitality—filter by category, material, room, or budget.</p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <button type="button" class="btn btn-outline mobile-filter-toggle" id="mobile-filter-toggle" aria-expanded="false" style="margin-bottom: 16px;">
+          ☰ Toggle Filters
+        </button>
+
+        <div class="shop-layout">
+          <!-- Sidebar Filters -->
+          <aside class="filter-sidebar" id="filter-sidebar" aria-label="Catalog Filters">
+            <div class="filter-header">
+              <h2>Refine Catalog</h2>
+              <button type="button" id="clear-filters-btn" style="font-size: 0.8rem; color: var(--terracotta); font-weight: 600;">Clear All</button>
+            </div>
+
+            <div class="filter-group">
+              <h3>Category</h3>
+              <label class="filter-option"><input type="checkbox" name="category" value="Beds" /> Beds</label>
+              <label class="filter-option"><input type="checkbox" name="category" value="Dining" /> Dining</label>
+              <label class="filter-option"><input type="checkbox" name="category" value="Seating" /> Seating</label>
+              <label class="filter-option"><input type="checkbox" name="category" value="Tables" /> Tables</label>
+              <label class="filter-option"><input type="checkbox" name="category" value="Storage" /> Storage &amp; Bedside</label>
+            </div>
+
+            <div class="filter-group">
+              <h3>Primary Material</h3>
+              <label class="filter-option"><input type="checkbox" name="material" value="Sheesham" /> Solid Sheesham</label>
+              <label class="filter-option"><input type="checkbox" name="material" value="Walnut" /> Solid Walnut</label>
+              <label class="filter-option"><input type="checkbox" name="material" value="Rattan" /> Natural Rattan Cane</label>
+              <label class="filter-option"><input type="checkbox" name="material" value="Velvet" /> Velvet Upholstery</label>
+              <label class="filter-option"><input type="checkbox" name="material" value="Marble" /> Indian Marble</label>
+              <label class="filter-option"><input type="checkbox" name="material" value="Steel" /> Steel &amp; Boucle</label>
+            </div>
+
+            <div class="filter-group">
+              <h3>Room / Collection</h3>
+              <label class="filter-option"><input type="checkbox" name="room" value="Bedroom" /> Bedroom</label>
+              <label class="filter-option"><input type="checkbox" name="room" value="Dining" /> Dining</label>
+              <label class="filter-option"><input type="checkbox" name="room" value="Living" /> Living</label>
+              <label class="filter-option"><input type="checkbox" name="room" value="Cafe & Hospitality" /> Cafe &amp; Hospitality</label>
+            </div>
+
+            <div class="filter-group">
+              <h3>Max Price</h3>
+              <div class="price-range-inputs">
+                <div style="display: flex; justify-content: space-between; font-size: 0.85rem;">
+                  <span>₹10,000</span>
+                  <strong id="price-range-value" style="color: var(--walnut);">₹85,000</strong>
+                </div>
+                <input type="range" id="price-range" min="10000" max="85000" step="1000" value="85000" aria-label="Maximum price filter" />
+              </div>
+            </div>
+          </aside>
+
+          <!-- Main Catalog Column -->
+          <div>
+            <div class="shop-toolbar">
+              <div class="shop-search-wrap">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="search" id="catalog-search" placeholder="Search by name, wood, finish, or room..." aria-label="Live search products" />
+              </div>
+
+              <div class="shop-sort-wrap">
+                <span id="results-count" style="font-size: 0.84rem; color: var(--text-muted); white-space: nowrap;">Showing 24 of 24 pieces</span>
+                <label for="catalog-sort" class="sr-only">Sort products</label>
+                <select id="catalog-sort">
+                  <option value="popular">Sort: Popularity</option>
+                  <option value="newest">Sort: New Arrivals</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="name-asc">Name: A to Z</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="active-filters-bar" id="active-filters-bar"></div>
+
+            <div class="products-grid products-grid-3" id="catalog-grid">
+              <!-- Rendered dynamically by js/filter.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/images/brand/urben-living-logo.jpg" alt="Urben Living" />
+          <p>Timeless-meets-modern Indian furniture crafted in seasoned Sheesham, solid walnut, handwoven rattan cane, natural marble, and brushed brass.</p>
+          <span style="font-size: 0.78rem; color: var(--brass-light);">Designed to Define Your Space.</span>
+        </div>
+        <div>
+          <h3 class="footer-heading">Shop Departments</h3>
+          <ul class="footer-links">
+            <li><a href="shop.html?category=Beds">Solid Wood Beds</a></li>
+            <li><a href="shop.html?category=Dining">Dining &amp; Bistro Tables</a></li>
+            <li><a href="shop.html?category=Seating">Sofas &amp; Accent Seating</a></li>
+            <li><a href="shop.html?category=Tables">Coffee &amp; Console Tables</a></li>
+            <li><a href="shop.html?category=Storage">Bedside &amp; Storage</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Customer Care</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About Urben Living</a></li>
+            <li><a href="faq.html">Frequently Asked Questions</a></li>
+            <li><a href="shipping-returns.html">Shipping &amp; Returns</a></li>
+            <li><a href="warranty-care.html">Warranty &amp; Material Care</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3 class="footer-heading">Showroom &amp; Contact</h3>
+          <p>Sample Showroom Address, Indiranagar, Bengaluru, India</p>
+          <p>Email: <a href="mailto:hello@urbenliving.example">hello@urbenliving.example</a></p>
+          <p>Phone: +91 00000 00000</p>
+          <p>Hours: Mon–Sun, 10:30 AM – 8:00 PM</p>
+        </div>
+      </div>
+      <div class="academic-disclaimer">
+        This website is created for an academic project. Product details, prices, and contact information are illustrative.
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Urben Living (Academic Project). All rights reserved.</span>
+        <span>Designed to Define Your Space</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/filter.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

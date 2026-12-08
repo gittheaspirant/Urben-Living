@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#FAF7F2"/>
+  <rect x="20" y="20" width="760" height="36" fill="#3A1D0B"/>
+  <text x="400" y="43" text-anchor="middle" fill="#F5E6D3" font-family="sans-serif" font-size="13">Announcement Bar</text>
+  <rect x="20" y="56" width="760" height="64" fill="#110C09"/>
+  <text x="45" y="94" fill="#F5E6D3" font-family="Georgia, serif" font-size="18">URBEN LIVING</text>
+  <text x="420" y="94" fill="#C9A24B" font-family="sans-serif" font-size="13">Home   Shop   Collections   About   Contact   [Search] [Cart]</text>
+  <rect x="20" y="135" width="370" height="210" fill="#F5E6D3" stroke="#5A2E12" stroke-width="1.5"/>
+  <text x="205" y="200" text-anchor="middle" fill="#24140B" font-family="Georgia, serif" font-size="18">HERO HEADLINE + CTA</text>
+  <text x="205" y="230" text-anchor="middle" fill="#5C4738" font-family="sans-serif" font-size="12">Explore Catalog / Shop by Room</text>
+  <rect x="410" y="135" width="370" height="210" fill="#EAD7C0" stroke="#5A2E12" stroke-width="1.5"/>
+  <text x="595" y="245" text-anchor="middle" fill="#5A2E12" font-family="sans-serif" font-size="14">[HERO PRODUCT PHOTO]</text>
+  <rect x="20" y="360" width="760" height="50" fill="#110C09"/>
+  <text x="400" y="390" text-anchor="middle" fill="#F5E6D3" font-family="sans-serif" font-size="12">TRUST STRIP: Craftsmanship • Solid Wood • 5-Yr Warranty • Free Delivery • Assembly</text>
+  <rect x="20" y="425" width="760" height="120" fill="#FFFFFF" stroke="#C9A24B"/>
+  <text x="400" y="450" text-anchor="middle" fill="#5A2E12" font-family="Georgia, serif" font-size="15">FEATURED CATEGORIES (5 Columns)</text>
+  <rect x="40" y="468" width="130" height="60" fill="#F5E6D3"/><rect x="188" y="468" width="130" height="60" fill="#F5E6D3"/>
+  <rect x="336" y="468" width="130" height="60" fill="#F5E6D3"/><rect x="484" y="468" width="130" height="60" fill="#F5E6D3"/>
+  <rect x="632" y="468" width="130" height="60" fill="#F5E6D3"/>
+  <rect x="20" y="560" width="760" height="150" fill="#F5E6D3" stroke="#5A2E12"/>
+  <text x="400" y="585" text-anchor="middle" fill="#5A2E12" font-family="Georgia, serif" font-size="15">SIGNATURE BESTSELLERS (4-Column Product Grid)</text>
+  <rect x="40" y="605" width="165" height="90" fill="#FFFFFF" stroke="#5A2E12"/><rect x="225" y="605" width="165" height="90" fill="#FFFFFF" stroke="#5A2E12"/>
+  <rect x="410" y="605" width="165" height="90" fill="#FFFFFF" stroke="#5A2E12"/><rect x="595" y="605" width="165" height="90" fill="#FFFFFF" stroke="#5A2E12"/>
+  <rect x="20" y="725" width="760" height="130" fill="#FFFFFF" stroke="#5A2E12"/>
+  <text x="400" y="795" text-anchor="middle" fill="#5A2E12" font-family="Georgia, serif" font-size="15">CRAFTSMANSHIP SPLIT + SHOP BY ROOM + TESTIMONIALS + NEWSLETTER</text>
+  <rect x="20" y="870" width="760" height="110" fill="#000000"/>
+  <text x="400" y="925" text-anchor="middle" fill="#F5E6D3" font-family="sans-serif" font-size="14">RICH FOOTER (4 Columns + Academic Project Disclaimer)</text>
+</svg>

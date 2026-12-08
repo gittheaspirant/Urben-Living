@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details | Urben Living</title>
+  <meta name="description" content="Explore dimensions, solid wood craftsmanship, material care, warranty, and delivery details at Urben Living." />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="announcement-bar">
+    Complimentary White-Glove Delivery &amp; Assembly • Use demo code <strong>URBEN10</strong> in cart for 10% off
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Urben Living Home">
+        <img src="assets/images/brand/urben-living-logo.jpg" alt="Urben Living — Designed to Define Your Space" />
+      </a>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html" class="active">Shop</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="search-toggle-btn" aria-label="Search catalog" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <a href="cart.html#wishlist-anchor" class="icon-btn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="badge-count empty" data-wishlist-badge>0</span>
+        </a>
+        <a href="cart.html" class="icon-btn" aria-label="Shopping Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="badge-count empty" data-cart-badge>0</span>
+        </a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="search-bar-drawer" id="search-bar-drawer">
+      <div class="container">
+        <form class="header-search-form" id="header-search-form" role="search">
+          <input type="search" placeholder="Search beds, rattan bedside tables, velvet armchairs..." aria-label="Search furniture" />
+          <button type="submit" class="btn btn-brass btn-sm">Search</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-drawer" id="mobile-nav-drawer" aria-hidden="true">
+    <div class="mobile-nav-panel">
+      <div class="mobile-nav-header">
+        <span style="font-family: var(--font-serif); font-size: 1.2rem; color: var(--brass-light);">Urben Living</span>
+        <button type="button" id="mobile-nav-close" aria-label="Close menu" style="font-size: 1.6rem; color: var(--bg-cream);">×</button>
+      </div>
+      <nav class="mobile-nav-links" aria-label="Mobile Navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop All Furniture</a>
+        <a href="collections.html">Collections &amp; Rooms</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact &amp; Showrooms</a>
+        <a href="cart.html">Shopping Cart</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="section-sm">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb" style="margin-bottom: 24px;">
+          <a href="index.html">Home</a> <span>/</span>
+          <a href="shop.html">Shop</a> <span>/</span>
+          <span id="pdp-breadcrumb-name">Product Details</span>
+        </nav>
+
+        <div id="product-detail-root">
+          <!-- Populated dynamically by js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-cream">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Pair With Your Piece</span>
+            <h2 class="section-title">Related Furniture</h2>
+          </div>
+          <a href="shop.html" class="btn btn-outline">Browse All</a>
+        </div>
+        <div class="products-grid" id="related-products-grid">
+          <!-- Populated dynamically by js/main.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Image Lightbox Modal -->
+  <div class="modal-backdrop" id="image-lightbox" role="dialog" aria-modal="true" aria-label="Enlarged product image">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close image zoom" style="top: 24px; right: 24px;">×</button>
+    <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+  </div>
+
+  <!-- Enquire Now Modal -->
+  <div class="modal-backdrop" id="enquire-modal" role="dialog" aria-modal="true" aria-labelledby="enquire-modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close enquiry dialog">×</button>
+      <span class="eyebrow">Custom Dimensions &amp; Bulk Orders</span>
+      <h2 id="enquire-modal-title" style="font-family: var(--font-serif); margin-bottom: 14px;">Enquire About This Piece</h2>
+      <p style="font-size: 0.86rem; color: var(--text-secondary); margin-bottom: 18px;">
+        Request wood stain swatches, custom sizing, or cafe/hospitality trade pricing. (Academic demo form — no data is sent.)
+      </p>
+      <form id="enquire-form">
+        <div class="form-group">
+          <label for="enquire-product-name">Product</label>
+          <input type="text" id="enquire-product-name" class="form-control" readonly />
+        </div>
+        <div class="form-group">
+          <label for="enquire-name">Your Name</label>
+          <input type="text" id="enquire-name" class="form-control" placeholder="e.g., Sample User" required />
+        </div>
+        <div class="form-group">
+          <label for="enquire-email">Email Address</label>
+          <input type="email" id="enquire-email" class="form-control" placeholder="name@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="enquire-notes">Message / Custom Request</label>
+          <textarea id="enquire-notes" rows="3" class="form-control" placeholder="Share preferred finish, delivery city, or quantity..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Demo Enquiry</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/images/brand/urben-living-logo.jpg" alt="Urben Living" />
+          <p>Timeless-meets-modern Indian furniture crafted in seasoned Sheesham, solid walnut, handwoven rattan cane, natural marble, and brushed brass.</p>
+          <span style="font-size: 0.78rem; color: var(--brass-light);">Designed to Define Your Space.</span>
+        </div>
+        <div>
+          <h3 class="footer-heading">Shop Departments</h3>
+          <ul class="footer-links">
+            <li><a href="shop.html?category=Beds">Solid Wood Beds</a></li>
+            <li><a href="shop.html?category=Dining">Dining &amp; Bistro Tables</a></li>
+            <li><a href="shop.html?category=Seating">Sofas &amp; Accent Seating</a></li>
+            <li><a href="shop.html?category=Tables">Coffee &amp; Console Tables</a></li>
+            <li><a href="shop.html?category=Storage">Bedside &amp; Storage</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Customer Care</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About Urben Living</a></li>
+            <li><a href="faq.html">Frequently Asked Questions</a></li>
+            <li><a href="shipping-returns.html">Shipping &amp; Returns</a></li>
+            <li><a href="warranty-care.html">Warranty &amp; Material Care</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3 class="footer-heading">Showroom &amp; Contact</h3>
+          <p>Sample Showroom Address, Indiranagar, Bengaluru, India</p>
+          <p>Email: <a href="mailto:hello@urbenliving.example">hello@urbenliving.example</a></p>
+          <p>Phone: +91 00000 00000</p>
+          <p>Hours: Mon–Sun, 10:30 AM – 8:00 PM</p>
+        </div>
+      </div>
+      <div class="academic-disclaimer">
+        This website is created for an academic project. Product details, prices, and contact information are illustrative.
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Urben Living (Academic Project). All rights reserved.</span>
+        <span>Designed to Define Your Space</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
